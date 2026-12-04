@@ -33,7 +33,7 @@ Newer versions are expected to work with little or no change.
 ## How to use the template
 1. Clone https://github.com/iarsystems/cmake-tutorial
 2. Open the template folder in Visual Studio Code.
-3. Install the [recommended extensions](.vscode/extensions).
+3. Install the [recommended extensions](.vscode/extensions.json).
 4. In hello.cpp, click the gutter next to `foo();` near line 20 for setting a breakpoint.
 5. Press <kbd>F5</kbd> or go to __Run__ → __Start Debugging__.
 
