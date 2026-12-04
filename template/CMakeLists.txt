@@ -25,7 +25,6 @@ target_compile_options(hello PRIVATE
 )
 
 target_link_options(hello PRIVATE
-  --config "linker/ST/stm32f407xG.icf"
   --map $<TARGET_FILE_DIR:hello> # Generate a map file for debugging
   --semihosting  # Enable semihosting for printf() output
 )
