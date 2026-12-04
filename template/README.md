@@ -1,6 +1,6 @@
 # Developing in Visual Studio Code with IAR
 
-This template provides a ready-to-use configuration for developing and debugging with the IAR Build Tools for Arm inside Visual Studio Code.  
+This template provides a ready-to-use configuration for developing and debugging with the IAR Build Tools for Arm inside Visual Studio Code.
 The sample application mixes C17 and C++20, prints short messages to the Debug Console, then enters an infinite loop so you can step through code and inspect variables.
 
 ## Requirements
@@ -26,7 +26,7 @@ Newer versions are expected to work with little or no change.
  ┗ 📄 iccarm.cmake         <-- IAR Toolchain file*
 ```
 > [!NOTE]
-> Files marked with `*` contain absolute installation paths.  
+> Files marked with `*` contain absolute installation paths.
 > Adjust them if you are using a different IAR toolchain version, or a different installation location (e.g., on Windows).
 >
 > See [Building and Debugging from Visual Studio Code](https://github.com/iarsystems/cmake-tutorial/wiki/Building-and-Debugging-from-Visual-Studio-Code) for more information.
@@ -34,7 +34,7 @@ Newer versions are expected to work with little or no change.
 ## How to use the template
 1. Clone https://github.com/iarsystems/cmake-tutorial
 2. Open the template folder in Visual Studio Code.
-3. Install the [recommended extensions](.vscode/extensions).
+3. Install the [recommended extensions](.vscode/extensions.json).
 4. In hello.cpp, click the gutter next to `foo();` near line 20 for setting a breakpoint.
 5. Press <kbd>F5</kbd> or go to __Run__ → __Start Debugging__.
 
